@@ -1,0 +1,6 @@
+# Data ingestion in this repository uses the Python 3 standard library only
+# (urllib, json, sqlite3, argparse, datetime). No third-party package is
+# required to download a sample of free public daily prices into SQLite.
+#
+# Later research steps (factor construction, models, evaluation) are not
+# implemented yet. Add libraries here only when you start writing that code.
